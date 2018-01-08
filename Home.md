@@ -7,6 +7,7 @@ Ficheros:
 * Respuestas2.doc: Fichero con las respuestas a las preguntas planteadas en el enunciado. Formato .doc
 * Respuestas2.pdf: Fichero con las respuestas a las preguntas planteadas en el enunciado. Formato .pdf
 * Airplane_Crashes.csv: Fichero con el dataset de entrada
+* Airplane_CrashesOUT.csv: Fichero con el dataset de salida. Contiene una entrada por año. Cada registro consta de un identificador del año, el año, el total de fallecidos, el número de accidentes del año y la media de fallecidos por accidente.
 
 * src: Directorio con el código fuente.
 * src/annualGraph.py: Generación de un gráfico con los años y los accidentes individuales
